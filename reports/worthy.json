@@ -1,0 +1,98 @@
+{
+  "site": "https://jati.furnitur.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/berita/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/4/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/5/",
+      "score": 85
+    },
+    {
+      "url": "/furnitur/",
+      "score": 90
+    },
+    {
+      "url": "/furnitur/kursi/",
+      "score": 90
+    },
+    {
+      "url": "/furnitur/lemari/",
+      "score": 90
+    },
+    {
+      "url": "/furnitur/meja/",
+      "score": 90
+    },
+    {
+      "url": "/furnitur/pintu/",
+      "score": 90
+    },
+    {
+      "url": "/furnitur/tempat-tidur/",
+      "score": 90
+    },
+    {
+      "url": "/gazebo/",
+      "score": 90
+    },
+    {
+      "url": "/joglo/",
+      "score": 90
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 85
+    },
+    {
+      "url": "/limasan/",
+      "score": 90
+    },
+    {
+      "url": "/pendopo/",
+      "score": 90
+    },
+    {
+      "url": "/portfolio/",
+      "score": 85
+    },
+    {
+      "url": "/produk/kursi-jati/",
+      "score": 85
+    },
+    {
+      "url": "/produk/lemari-jati/",
+      "score": 85
+    },
+    {
+      "url": "/produk/meja-jati/",
+      "score": 85
+    },
+    {
+      "url": "/produk/pintu-jati/",
+      "score": 85
+    },
+    {
+      "url": "/produk/ranjang-jati/",
+      "score": 85
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 85
+    }
+  ]
+}
